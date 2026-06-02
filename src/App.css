@@ -1,0 +1,72 @@
+/* Global CSS Styling */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+/* Webpage body background image styling */
+body {
+   background:
+    linear-gradient(
+      rgba(0,0,0,0.1),
+      rgba(0,0,0,0.1)
+    ),
+  url("https://static.vecteezy.com/system/resources/thumbnails/046/214/344/small_2x/blue-gradient-abstract-background-photo.jpg");
+}
+
+/* About page styling */
+.page{
+  padding:40px;
+  text-align:center;
+}
+
+/* About page paragraph styling */
+.page p{
+  margin:10px 0;
+}
+
+/* Cards styling */
+.user-card{
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  max-width:400px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Button styling */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 20px;
+  background:#222;
+  color:white;
+  text-decoration:none;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* Profile card styling */
+.profile-card{
+  background:white;
+  max-width:500px;
+  margin:20px auto;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  text-align:left;
+}
+
+/* Footer styling */
+.footer{
+  background:#222;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+}
